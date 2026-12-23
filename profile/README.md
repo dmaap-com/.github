@@ -38,7 +38,7 @@ dmaap up -p shop -s web    # → https://web-shop.dmaap.app
 
 ### What runs on Dmaap
 
-| | |
+| | What you get |
 |---|---|
 | **Apps** | Node.js, Python, Go, static sites and Dockerfiles, with a running copy for each pull request |
 | **Data** | Postgres, MySQL and Valkey, with the last seven daily backups kept free; buckets that work with S3 libraries |
