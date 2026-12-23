@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help with your Dmaap account, a deploy or billing
+    url: https://dmaap.com/contact.html
+    about: Write to support@dmaap.com. These repositories hold only the plugin and examples.
+  - name: Documentation
+    url: https://app.dmaap.com/docs
+    about: How to deploy, databases, domains, the CLI and MCP.
+  - name: Report a security problem
+    url: https://github.com/dmaap-com/.github/blob/main/SECURITY.md
+    about: Privately by e-mail, never in a public issue.

@@ -58,4 +58,4 @@ The server is `https://app.dmaap.com/mcp`. You log in through the browser; there
 
 Listed in the [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.dmaap) as `com.dmaap/dmaap`, and on npm as [`dmaap`](https://www.npmjs.com/package/dmaap).
 
-<sub>Support: support@appzur.com · [Contact](https://dmaap.com/contact.html) · [About](https://dmaap.com/about.html)</sub>
+<sub>Support: support@dmaap.com · [Contact](https://dmaap.com/contact.html) · [About](https://dmaap.com/about.html)</sub>
