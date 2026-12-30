@@ -14,7 +14,7 @@
   <a href="https://dmaap.com/llms.txt">llms.txt</a>
 </p>
 
-**Dmaap** runs your app from a folder, a GitHub repository, a Docker image or a request to your AI coding tool, and gives it an HTTPS address. It is maintained and run by [Appzur](https://appzur.com), and is not related to ONAP's DMaaP.
+**Dmaap** runs your app from a folder, a GitHub repository, a Docker image or a request to your AI coding tool, and gives it an HTTPS address. It is run by TwoZero, in New Delhi, India, and is not related to ONAP's DMaaP.
 
 ### Deploy
 
