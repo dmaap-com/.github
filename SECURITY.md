@@ -18,6 +18,6 @@ We reply within 3 working days, keep you informed while we fix it, and credit yo
 
 - access, change or delete data that is not yours
 - run tests that slow down or stop the service for others (load tests, spam)
-- use social engineering or physical attacks against Dmaap or Appzur staff
+- use social engineering or physical attacks against Dmaap or TwoZero staff
 
-Dmaap is maintained and run by [Appzur](https://appzur.com).
+Dmaap is run by TwoZero, in New Delhi, India.
